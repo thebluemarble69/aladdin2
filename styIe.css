@@ -1,0 +1,318 @@
+@import url('https://fonts.googleapis.com/css2?family=Bungee&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Angkor&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Sansation:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    color: white;
+}
+@font-face {
+    font-family: "J";
+    src: url("xxx.ttf");
+}
+body{
+    background-color: black;
+    overflow: hidden;
+    min-height: 100vh;
+    min-width: 100vw;
+}
+
+
+
+.stars{
+    position: absolute;
+    pointer-events: none;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+}
+.star{
+    position: absolute;
+    background-color: #fff;
+    border-radius: 50%;
+    animation: twinkle 3s infinite;
+}
+
+
+
+
+a{
+    list-style: none;
+    text-decoration: none;
+}
+
+.link{
+    position: fixed;
+    height: 100%;
+    width: 100px;
+    left: 0;
+    gap: 2rem;
+    top: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+#d1,#d2,#d3{
+    transform: translateY(0px);
+    transition: transform .3s;
+}
+#d1:hover, #d2:hover, #d3:hover{
+    transform: translateY(-4px);
+}
+a{list-style:none;text-decoration:none;}
+.halwa{
+    position: fixed;
+    height: 60px;
+    width: 100%;
+    left: 0;
+    bottom: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: rgba(0, 0, 0, 0.452);
+    pointer-events: none;
+}
+.halwa p{color: rgba(255,255,255,0.4);font-size: 13px;}
+i{
+    font-size: 22px;
+    /* color: rgba(255,255,255,0.83); */
+    color: transparent;
+    background-image: linear-gradient(to bottom right, #11998e, #38ef7d);
+    background-clip: text;
+}
+
+nav{
+    box-shadow: 0px 0px 56px 3px #108d10;
+    height: 80px;                                    /*change for main too*/
+    width: 100%;
+    position: relative;
+    /* display: flex;
+    justify-content: center;
+    align-items: center; */
+    z-index: 1;
+}
+nav::before{
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 2;
+    height: 1px;
+    box-shadow: 0px 0px 66px 17px #0f7a0f;
+}
+.navbar{
+    max-width: 1400px;
+    height: 100%;
+    margin: 0 auto;
+    display: flex;
+    overflow: hidden;
+    justify-content: space-between;
+    align-items: center;
+}
+.text {
+    padding: 12px;
+    font-family: "Bungee", sans-serif;
+    cursor: pointer;
+    border-radius: 3px 0px 5px 0px;
+    background-color: #2e2e2e;
+    /* color: rgb(221, 221, 87); */
+    animation: suckmacoc 10s linear infinite;
+}
+#oop{
+    color: rgb(0, 255, 255);
+}
+.links{
+    display: flex;
+    gap: 5px;
+}
+.navbar .logo img{width: 100px; height: 100px;}
+.links p{
+    font-family: "J";
+    font-size: 23px;
+    font-weight: 200;
+    background-image: linear-gradient(to left, #3299b3, #6dd5ed);
+    background-clip: text;
+    color: transparent;
+}
+.live{
+    border-radius: 50%;
+    aspect-ratio: 1/1;
+    height: 20px;
+    /* background-color: #38ef7d; */
+    background-image: radial-gradient(circle,rgba(19, 232, 43, 1) 0%, rgba(17, 99, 42, 1) 54%);
+    align-self: center;
+}
+main {
+    height: calc(100vh - 80px);
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    background-image: linear-gradient(to bottom right, #676767, #007130), url("https://png.pngtree.com/background/20230611/original/pngtree-minecraft-castle-in-the-middle-of-the-mountains-picture-image_3136285.jpg");
+    background-blend-mode: multiply;
+}
+main h1{
+    font-family: "Bungee", sans-serif;
+    font-size: 40px;
+    margin-top: 4rem;
+    /* text-shadow: 0px 0px 12px white; */
+}
+main h4{font-size: 18px;}
+#d33::selection{
+    color: aqua;
+    background-color: violet;
+}
+
+
+.ppsosmol {
+    margin-top: 3rem;
+    border: 1px solid rgba(255, 255, 255, 0.582);
+    padding: 19px 29px;
+    background-color: rgba(70, 73, 71, 0.685);
+    border-radius: 13px;
+}
+.ipaddr {
+    text-transform: lowercase;
+    user-select: all;
+    /* background-image: linear-gradient(to top, rgb(230, 230, 230), rgb(233, 199, 171));
+    color: transparent;
+    background-clip: text; */
+    color: rgb(255, 247,0);
+    font-family: "Sansation", sans-serif;
+    font-weight: 300;
+    cursor: pointer;
+}
+.copibtn{
+    margin-top: 1.3rem;
+    background-color: #a855f7;
+    padding: 15px 30px;
+    cursor: pointer;
+    font-family: "Outfit", sans-serif;
+    border-radius: 10px;
+    border: none;
+    font-size: 1.1rem;
+    box-shadow: 0 0 20px #a855f780;
+    transition: all .3s ease;
+    animation: didyjuice 1s ease-out;
+    outline: none;
+    opacity: 0;
+    animation-delay: 0.8s;
+}
+.content svg{height: 32px;width: 32px;}
+.copibtn:hover{
+    scale: 1.1;
+    background-color: #c084fc;
+    box-shadow: 0 0 30px rgba(168, 85, 247, 0.5);
+}
+.copibtn:active{
+    scale: 1;
+    background-color: #a855f7;
+    box-shadow: 0 0 20px #a855f780;
+}
+.toast {
+    position: fixed;
+    bottom: 30px;
+    left: 50%;
+    transform: translateX(-50%) translateY(100px);
+    background: #1f1f1f;
+    color: white;
+    padding: 1rem 2rem;
+    border-radius: 8px;
+    box-shadow: 0 5px 20px rgba(93,231, 102, 0.18);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    opacity: 0;
+    transition: all 0.5s cubic-bezier(0.68, -0.55, 0.27, 1.55);
+    z-index: 100;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.toast.show {
+    transform: translateX(-50%) translateY(0);
+    opacity: 1;
+}
+
+.toast-icon {
+    color: #10b981;
+}
+.icon {
+    transform: translateY(4px);
+}
+
+
+@keyframes twinkle {
+    0%, 100% {
+        opacity: 0.3;
+    }
+    50% { opacity: 1; }
+}
+@keyframes didyjuice {
+    from{
+        transform: translateY(40px);
+        opacity: 0;
+    }
+    to{
+        transform: translateY(0px);
+        opacity: 1;
+    }
+}
+
+@keyframes suckmacoc {
+    0%{color: yellow;}
+    20%{color: lime;}
+    40%{color: lightblue;}
+    60%{color: aqua;}
+    80%{color: orange;}
+    100%{color: yellowgreen;}
+}
+@media (max-width: 1410px){
+    .navbar{
+        max-width: 1190px;
+    }
+}
+
+
+@media (max-width: 1309px){
+    .navbar{
+        max-width: 1050px;
+    }
+    .link{width: 50px;}
+}
+
+@media (max-width: 680px){
+    .text,.links{display: none;}
+    .navbar{width: fit-content;margin: 0 auto;}
+    nav{height: 59px;}
+    .navbar .logo img{width: 64px; height: 64px;}
+    .toast{scale: 0.77;}
+    .toast.show{transform: translateX(-84%) translateY(0);}
+}
+@media (max-width: 726px){
+    main h1{font-size: 28px;}
+    main h4{font-size: 12px;}
+    .copibtn,.copibtn:active,.ppsosmol{scale: 0.89;}
+    .copibtn:hover{scale: 0.95;}
+    .content svg{height: 28px;width: 28px;}
+
+}
+@media (max-width: 464px){
+    body{overflow: hidden;height:100dvh;width:100dvw;}
+    main h4{font-size: 13px;}
+    main h1{font-size: 23px;}
+    .copibtn,.copibtn:active,.ppsosmol{scale: 0.79;}
+    .copibtn:hover{scale: 0.9;}
+    .content svg{height: 21px;width: 21px;}
+    .toast{scale: 0.66;font-size: 12px;}
+    .toast.show{transform: translateX(-84%) translateY(0);}
+}
